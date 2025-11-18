@@ -1,0 +1,5 @@
+2025-10-23 14:50:35,631 [DEBUG] This is a DEBUG message
+2025-10-23 14:50:35,631 [INFO] This is an INFO message
+2025-10-23 14:50:35,632 [WARN] This is a WARNING message
+2025-10-23 14:50:35,632 [ERROR] This is an ERROR message
+2025-10-23 14:50:35,632 [FATAL] This is a FATAL message
